@@ -1,0 +1,1 @@
+解决方案：删除 C:\Users\username\AppData\Roaming\npm 文件夹即可
